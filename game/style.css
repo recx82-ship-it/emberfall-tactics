@@ -1,0 +1,7 @@
+/* Emberfall Tactics — full-window stage, canvas letterboxed to 16:9. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; background: #171221; overflow: hidden; }
+#stage { height: 100%; display: flex; align-items: center; justify-content: center;
+  background: radial-gradient(1200px 700px at 50% 30%, #33244a 0%, #171221 70%); }
+#game { width: min(100vw, calc(100vh * 16 / 9)); height: auto; aspect-ratio: 16 / 9;
+  border-radius: 10px; box-shadow: 0 18px 60px rgba(0,0,0,0.6); cursor: pointer; }
